@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Gallery</title>
+    <link rel="stylesheet" href="skill.css" />
+  </head>
+  <body>
+    <div class="skill-container">
+      <!-- Left Grid Pane -->
+      <div class="skill-grid">
+        <div
+          class="skill-card active"
+          onclick="
+            showSkill(
+              'Web Development',
+              'image/skill1.png',
+              'Creating and designing websites using HTML and CSS.',
+              this,
+            )
+          "
+        >
+        <!-- Skill 1: Web Development -->
+          <div class="image-frame">
+            <img src="image/skill1.png" alt="WB" />
+          </div>
+          <span class="skill-label">Web Development</span>
+        </div>
+
+        <div
+          class="skill-card"
+          onclick="
+            showSkill(
+              'Adaptability',
+              'image/skill2.png',
+              'Adjusting easily to new situations and environments.',
+              this,
+            )
+          "
+        >
+        <!-- Skill 2: Adaptability -->
+          <div class="image-frame">
+            <img src="image/skill2.png" alt="A" />
+          </div>
+          <span class="skill-label">Adaptability</span>
+        </div>
+
+        <div
+          class="skill-card"
+          onclick="
+            showSkill(
+              'Intrapersonal Skills',
+              'image/skill3.png',
+              'Understanding and managing my own emotions and behavior.',
+              this,
+            )
+          "
+        >
+        <!-- Skill 3: Intrapersonal -->
+          <div class="image-frame">
+            <img src="image/skill3.png" alt="I" />
+          </div>
+          <span class="skill-label">Intrapersonal</span>
+        </div>
+
+        <div
+          class="skill-card"
+          onclick="
+            showSkill(
+              'Python Programming',
+              'image/skill4.png',
+              'Writing basic Python codes and programs.',
+              this,
+            )
+          "
+        >
+        <!-- Skill 4: Python -->
+          <div class="image-frame">
+            <img src="image/skill4.png" alt="python" />
+          </div>
+          <span class="skill-label">Python</span>
+        </div>
+
+        <div
+          class="skill-card"
+          onclick="
+            showSkill(
+              'Problem-Solving Skills',
+              'image/skill5.png',
+              'Finding solutions to different challenges.',
+              this,
+            )
+          "
+        >
+
+        <!-- Skill 5: Problem Solving -->
+          <div class="image-frame">
+            <img src="image/skill5.png" alt="PS" />
+          </div>
+          <span class="skill-label">Problem Solving</span>
+        </div>
+
+        <div
+          class="skill-card"
+          onclick="
+            showSkill(
+              'Time Management',
+              'image/skill6.png',
+              'Organizing tasks and completing them on time.',
+              this,
+            )
+          "
+        >
+        <!-- Skill 6: Time Management -->
+          <div class="image-frame">
+            <img src="image/skill6.png" alt="TM" />
+          </div>
+          <span class="skill-label">Time Management</span>
+        </div>
+      </div>
+
+      <!-- Right Preview Side -->
+      <div class="preview">
+        <div class="preview-title" id="p-title">Web Development</div>
+        <div class="preview-image-frame">
+          <img
+            id="p-img"
+            src="image/skill1.png"
+            alt=""
+          />
+        </div>
+        <div class="preview-description" id="p-desc">
+          Creating and designing websites using HTML and CSS.
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      function showSkill(title, img, desc, element) {
+        // Update text and image
+        document.getElementById("p-title").innerText = title;
+        document.getElementById("p-img").src = img;
+        document.getElementById("p-desc").innerText = desc;
+
+        // Update active highlight style on cards
+        document
+          .querySelectorAll(".skill-card")
+          .forEach((c) => c.classList.remove("active"));
+        element.classList.add("active");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOG in YANNA's World!!!.</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f8f9fa;
+        height: 100vh;
+        display: flex;
+        padding: 12px;
+      }
+
+      .content {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        gap: 12px;
+      }
+
+      .left_side {
+        flex: 3;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .scene-container {
+        flex: 1;
+        border: 2px solid #2f3640;
+        overflow: hidden;
+        border-radius: 2px;
+      }
+
+      .room-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .dialogue-box {
+        background: #1e1e24;
+        color: #fff;
+        border: 3px solid #ff9ff3;
+        border-radius: 6px;
+        padding: 1rem 1.25rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 80px;
+        box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+      }
+
+      .dialogue-text {
+        font-size: 0.95rem;
+        font-weight: bold;
+      }
+
+      .myname {
+        color: #FF788D;
+        margin-right: 0.5rem;
+      }
+
+      .right_side {
+        flex: 1.2;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        
+      }
+
+      .id-card {
+        background: #FF6082;
+        border: 2px solid #2f3640;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+      }
+
+      .id-photo-container {
+        width: 100%;
+        height: 170px;
+        border: 2px solid #ff9ff3;
+        overflow: hidden;
+        background: #eee;
+        margin-bottom: 8px;
+      }
+
+      .id-photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .id-label {
+        background: #FF95A5;
+        color: #fff;
+        font-weight: bold;
+        padding: 4px;
+        font-size: 0.9rem;
+        border: 1px solid #2f3640;
+        letter-spacing: 1px;
+      }
+
+      .info-box {
+        background: #fff;
+        border: 2px solid #2f3640;
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 0.8rem;
+        font-weight: bold;
+        box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2);
+      }
+
+      .info-row {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px dashed #dfe6e9;
+        padding-bottom: 4px;
+      }
+
+      .greetings {
+        background: #FF6082;
+        color: #fff;
+        border: 2px solid #2f3640;
+        padding: 10px;
+        font-family: inherit;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 3px 3px 0px #2f3640;
+        transition:
+          transform 0.1s,
+          box-shadow 0.1s;
+      }
+
+      .greetings:hover {
+        background: #FF95A5;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <div class="left_side">
+        <div class="scene-container">
+          <img
+            src="image/Yana.png"
+            alt="YANNA Room"
+            class="room-img"
+          />
+        </div>
+        
+        <div class="dialogue-box">
+          <div class="dialogue-text">
+            <span class="myname">"Yanna"</span> Oh, hello! I’d love to share a little about myself. I enjoy discovering new things that challenge my creativity, exploring different applications and software, and learning new skills to continuously improve my knowledge. During my free time, I love listening to music to relax and watching movies for entertainment.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="right_side">
+        <div class="id-card">
+          <div class="id-photo-container">
+            <img src="image/Yanna1.png" alt="YANNA ID" class="id-photo" />
+          </div>
+          <div class="id-label">YANNA</div>
+        </div>
+
+        <div class="info-box">
+          <div class="info-row">
+            <span>NAME</span> <span>Alliana Grace S. Perono</span>
+          </div>
+          <div class="info-row">
+            <span>BIRTH</span> <span>November 7, 2006</span>
+          </div>
+          <div class="info-row"><span>BLOOD TYPE</span> <span>A</span></div>
+          <div class="info-row"><span>AGE</span> <span>19</span></div>
+        </div>
+
+        <div class="greetings">HELLO!!</div>
+      </div>
+    </div>
+  </body>
+</html>

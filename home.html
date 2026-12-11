@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desktop - Home</title>
+    <link rel="stylesheet" href="main-nav.css" />
+  </head>
+  <body
+    style="
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: url(https://i.pinimg.com/736x/30/73/96/3073960cd67699563a673dcf31b91d56.jpg)
+        center/cover no-repeat fixed;
+      font-family: &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    "
+  >
+    <!-- Desktop Icons Area -->
+    <div
+      style="
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: flex-start;
+        z-index: 10;
+      "
+    >
+      <!-- Profile Folder Icon -->
+      <a
+        href="#"
+        onclick="openModal('profile-container', event)"
+        style="
+          text-decoration: none;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 80px;
+          text-align: center;
+          padding: 0.5rem;
+          border-radius: 4px;
+        "
+        onmouseover="this.style.background = 'rgba(255,255,255,0.1)'"
+        onmouseout="this.style.background = 'transparent'"
+      >
+        <img
+          width="48"
+          height="48"
+          src="https://img.icons8.com/color/48/folder-invoices--v1.png"
+          alt="Profile Folder"
+          style="margin-bottom: 4px"
+        />
+        <span
+          style="
+            color: #ffffff;
+            font-size: 12px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+          "
+          >Profile</span
+        >
+      </a>
+
+      <!-- Skill Folder Icon -->
+      <a
+        href="#"
+        onclick="openModal('skill-container', event)"
+        style="
+          text-decoration: none;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 80px;
+          text-align: center;
+          padding: 0.5rem;
+          border-radius: 4px;
+        "
+        onmouseover="this.style.background = 'rgba(255,255,255,0.1)'"
+        onmouseout="this.style.background = 'transparent'"
+      >
+        <img
+          width="48"
+          height="48"
+          src="https://img.icons8.com/color/48/folder-invoices--v1.png"
+          alt="Skill Folder"
+          style="margin-bottom: 4px"
+        />
+        <span
+          style="
+            color: #ffffff;
+            font-size: 12px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+          "
+          >Skill</span
+        >
+      </a>
+
+      <!-- Contact Folder Icon -->
+      <a
+        href="#"
+        onclick="openModal('contact-container', event)"
+        style="
+          text-decoration: none;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 80px;
+          text-align: center;
+          padding: 0.5rem;
+          border-radius: 4px;
+        "
+        onmouseover="this.style.background = 'rgba(255,255,255,0.1)'"
+        onmouseout="this.style.background = 'transparent'"
+      >
+        <img
+          width="48"
+          height="48"
+          src="https://img.icons8.com/color/48/folder-invoices--v1.png"
+          alt="Contact Folder"
+          style="margin-bottom: 4px"
+        />
+        <span
+          style="
+            color: #ffffff;
+            font-size: 12px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+          "
+          >Contact</span
+        >
+      </a>
+    </div>
+
+    <!-- PROFILE Cointainer -->
+    <div
+      id="profile-container"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      "
+    >
+      <div
+        id="profile-window-box"
+        style="
+          position: relative;
+          width: 900px;
+          height: 560px;
+          background-color: #dcdde1;
+          color: #2f3640;
+          border-radius: 4px;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          border: 2px solid #ffffff;
+          outline: 2px solid #718093;
+        "
+      >
+        <div
+          id="profile-header"
+          style="
+            background-color: #ff6082;
+            height: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 0.75rem;
+            border-bottom: 2px solid #718093;
+            cursor: grab;
+            user-select: none;
+          "
+        >
+          <div style="font-size: 0.75rem; font-weight: bold; color: #fff">
+            <span>LOG in YANNA's WORLD!!!. </span>
+          </div>
+          <div style="display: flex; height: 100%">
+            <button
+              onclick="closeModal('profile-container')"
+              style="
+                width: 35px;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background: #f5f6fa;
+                border: none;
+                border-left: 1px solid #dcdde1;
+                cursor: pointer;
+                background-color: #eb4d4b;
+              "
+            >
+              <img
+                src="https://img.icons8.com/fluency-systems-regular/48/FFFFFF/delete-sign--v1.png"
+                alt="close"
+                style="
+                  width: 12px;
+                  height: 12px;
+                  filter: brightness(0) invert(1);
+                "
+              />
+            </button>
+          </div>
+        </div>
+        <!--Connection Between home and profile page  -->
+        <iframe
+          src="profile.html"
+          style="
+            width: 100%;
+            height: calc(100% - 32px);
+            border: none;
+            background: #f8f9fa;
+          "
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- SKILL WINDOW -->
+    <div
+      id="skill-container"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      "
+    >
+      <div
+        id="skill-window-box"
+        style="
+          position: relative;
+          width: 900px;
+          height: 560px;
+          background-color: #dcdde1;
+          color: #2f3640;
+          border-radius: 4px;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          border: 2px solid #ffffff;
+          outline: 2px solid #718093;
+        "
+      >
+        <div
+          id="skill-header"
+          style="
+            background-color: #ff6082;
+            height: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 0.75rem;
+            border-bottom: 2px solid #718093;
+            cursor: grab;
+            user-select: none;
+          "
+        >
+          <div style="font-size: 0.75rem; font-weight: bold; color: #ffffff">
+            <span>
+              <img
+                width="20"
+                height="20"
+                src="https://img.icons8.com/color/48/folder-invoices--v1.png"
+                alt="Contact Folder"
+              />
+              Skill Gallery</span
+            >
+          </div>
+          <div style="display: flex; height: 100%">
+            <button
+              onclick="closeModal('skill-container')"
+              style="
+                width: 35px;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background: #f5f6fa;
+                border: none;
+                border-left: 1px solid #dcdde1;
+                cursor: pointer;
+                background-color: #eb4d4b;
+              "
+            >
+              <img
+                src="https://img.icons8.com/fluency-systems-regular/48/FFFFFF/delete-sign--v1.png"
+                alt="close"
+                style="
+                  width: 12px;
+                  height: 12px;
+                  filter: brightness(0) invert(1);
+                "
+              />
+            </button>
+          </div>
+        </div>
+        <!-- Connection between home and skill -->
+        <iframe
+          src="skill.html"
+          style="
+            width: 100%;
+            height: calc(100% - 32px);
+            border: none;
+            background: #ffffff;
+          "
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- CONTACT WINDOW -->
+    <div
+      id="contact-container"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+      "
+    >
+      <div
+        id="contact-window-box"
+        style="
+          position: relative;
+          width: 650px;
+          height: 380px;
+          background-color: #dcdde1;
+          color: #2f3640;
+          border-radius: 4px;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          border: 2px solid #ffffff;
+          outline: 2px solid #718093;
+        "
+      >
+        <div
+          id="contact-header"
+          style="
+            background-color: #ff6b81;
+            height: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 0.75rem;
+            border-bottom: 2px solid #718093;
+            cursor: grab;
+            user-select: none;
+          "
+        >
+          <div style="font-size: 0.75rem; font-weight: bold; color: #ffffff">
+            <span>Contact Card</span>
+          </div>
+          <div style="display: flex; height: 100%">
+            <button
+              onclick="closeModal('contact-container')"
+              style="
+                width: 35px;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background: #eb4d4b;
+                border: none;
+                border-left: 1px solid #718093;
+                cursor: pointer;
+              "
+            >
+              <img
+                src="https://img.icons8.com/fluency-systems-regular/48/FFFFFF/delete-sign--v1.png"
+                alt="close"
+                style="width: 12px; height: 12px"
+              />
+            </button>
+          </div>
+        </div>
+        <!-- Connection between contacnt and home -->
+        <iframe
+          src="contact.html"
+          style="
+            width: 100%;
+            height: calc(100% - 32px);
+            border: none;
+            background: #ffffff;
+          "
+        ></iframe>
+      </div>
+    </div>
+    <!-- Bottom Navbar 
+        Not functioning just a design, except for the nav-left-->
+    <div id="bottom-nav">
+      <div class="nav-left">
+        <a href="main.html">
+          <img
+            src="https://img.icons8.com/fluency/48/windows-11.png"
+            alt="Windows Start"
+          />
+        </a>
+        <div class="search-bar">
+          <img
+            src="https://img.icons8.com/ios/50/search--v1.png"
+            alt="Search"
+          />
+          Type here to search
+        </div>
+
+        <div class="task-view">
+          <img
+            src="https://img.icons8.com/fluency/48/task-view.png"
+            alt="Task View"
+          />
+          <img
+            src="https://img.icons8.com/fluency/48/ms-edge-new.png"
+            alt="Edge"
+          />
+          <img
+            src="https://img.icons8.com/color/48/folder-invoices--v1.png"
+            alt="Explorer"
+          />
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <span style="cursor: pointer"
+          ><img
+            width="14"
+            height="14"
+            src="https://img.icons8.com/metro/26/FFFFFF/chevron-up.png"
+            alt="Up"
+        /></span>
+        <span style="text-align: center; line-height: 1.1"
+          >ENG <br />
+          US</span
+        >
+        <span style="display: flex; gap: 8px; align-items: center">
+          <img
+            width="16"
+            height="16"
+            src="https://img.icons8.com/fluency-systems-filled/48/FFFFFF/wifi.png"
+            alt="Wifi"
+          />
+          <img
+            width="16"
+            height="16"
+            src="https://img.icons8.com/fluency-systems-regular/48/FFFFFF/high-volume.png"
+            alt="Volume"
+          />
+          <img
+            width="16"
+            height="16"
+            src="https://img.icons8.com/windows/32/FFFFFF/medium-battery.png"
+            alt="Battery"
+          />
+        </span>
+        <span style="text-align: right; line-height: 1.2">
+          <time id="current-time"></time>
+        </span>
+      </div>
+    </div>
+
+    <!-- JavaScript  -->
+    <script>
+      //   Live Time Update
+      function updateTime() {
+        const now = new Date();
+        const options = { year: "numeric", day: "numeric", month: "numeric" };
+        const timeElement = document.getElementById("current-time");
+        if (timeElement) {
+          timeElement.dateTime = now.toISOString();
+          timeElement.innerHTML = `${now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} <br> ${now.toLocaleDateString(undefined, options)}`;
+        }
+      }
+      setInterval(updateTime, 1000);
+      updateTime();
+
+      // Open/Close Logic
+      function openModal(modalId, e) {
+        e.preventDefault();
+        document.getElementById(modalId).style.display = "flex";
+      }
+
+      function closeModal(modalId) {
+        document.getElementById(modalId).style.display = "none";
+      }
+
+      // Draggable Windows Logic for Profile & Skill Modals
+      function makeDraggable(windowBoxId, headerId) {
+        const winBox = document.getElementById(windowBoxId);
+        const header = document.getElementById(headerId);
+
+        let isDragging = false;
+        let startX, startY;
+
+        header.addEventListener("mousedown", (e) => {
+          if (e.target.closest("button")) return;
+          isDragging = true;
+          startX = e.clientX - winBox.offsetLeft;
+          startY = e.clientY - winBox.offsetTop;
+          header.style.cursor = "grabbing";
+        });
+
+        document.addEventListener("mousemove", (e) => {
+          if (!isDragging) return;
+          let newX = e.clientX - startX;
+          let newY = e.clientY - startY;
+          winBox.style.position = "absolute";
+          winBox.style.left = `${newX}px`;
+          winBox.style.top = `${newY}px`;
+        });
+
+        document.addEventListener("mouseup", () => {
+          isDragging = false;
+          header.style.cursor = "grab";
+        });
+      }
+
+      makeDraggable("profile-window-box", "profile-header");
+      makeDraggable("skill-window-box", "skill-header");
+      makeDraggable("contact-window-box", "contact-header");
+    </script>
+  </body>
+</html>
